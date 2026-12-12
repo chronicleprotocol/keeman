@@ -30,3 +30,6 @@ node_modules/
 
 # Go Workspaces
 go.work
+
+# Agent-specific local instructions; AGENTS.md is the committed, agent-agnostic file
+CLAUDE.md
